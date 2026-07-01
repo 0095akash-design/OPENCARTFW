@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","4377","User login test @master @sanity @regression","firefox","2026-06-30","failed","2026-06-30","","Login.spec.ts","",""
+"","5772","User registration test @master @sanity @regression","chromium","2026-06-30","passed","2026-06-30","","AccountRegistration.spec.ts","",""
+"","6764","User registration test @master @sanity @regression","webkit","2026-06-30","passed","2026-06-30","","AccountRegistration.spec.ts","",""
+"","2435","User login test @master @sanity @regression","webkit","2026-06-30","failed","2026-06-30","","Login.spec.ts","",""
+"","2034","User login test @master @sanity @regression","chromium","2026-06-30","failed","2026-06-30","","Login.spec.ts","",""
+"","7419","User registration test @master @sanity @regression","firefox","2026-06-30","passed","2026-06-30","","AccountRegistration.spec.ts","",""
